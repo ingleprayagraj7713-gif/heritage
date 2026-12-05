@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: heritage-backend
+  namespace: heritage
+spec:
+  type: ClusterIP
+  selector:
+    app: heritage-backend
+  ports:
+    - name: http
+      port: 8000
+      targetPort: http

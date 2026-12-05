@@ -1,0 +1,11 @@
+# Implementation backlog (infra excluded)
+- Auth.js Google/email login
+- PostgreSQL + migrations
+- Admin CRUD and review queue
+- S3 presigned uploads and moderation
+- Fort/temple bulk ingestion pipeline
+- Google Maps JavaScript/Routes/Places APIs
+- Weather provider
+- Community, reviews, events and badges
+- AI Maharaj RAG with citations
+- Automated tests, accessibility and SEO schema

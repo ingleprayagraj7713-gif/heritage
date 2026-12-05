@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: heritage-frontend
+  namespace: heritage
+spec:
+  type: LoadBalancer
+  selector:
+    app: heritage-frontend
+  ports:
+    - name: http
+      port: 80
+      targetPort: http

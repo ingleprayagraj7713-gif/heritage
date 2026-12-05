@@ -1,0 +1,1 @@
+import ModulePage from"../../components/ModulePage";export default function Page(){return <ModulePage eyebrow="EVENTS" title="आगामी ट्रेक आणि उत्सव" description="Admin-approved treks, स्थानिक उत्सव आणि registrations येथे दिसतील."><div className="panel"><h2>अद्याप प्रकाशित कार्यक्रम नाहीत</h2><p>Backend मधील /api/v1/events endpoint शी ही page जोडा.</p></div></ModulePage>}

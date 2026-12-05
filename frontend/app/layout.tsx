@@ -1,0 +1,1 @@
+import './globals.css';export const metadata={title:'महाराष्ट्र गड-किल्ले व देवस्थान एक्सप्लोरर',description:'महाराष्ट्रातील गड-किल्ले, प्रमुख मंदिरे, इतिहास आणि प्रवास माहिती.'};export default function Layout({children}:{children:React.ReactNode}){return <html lang="mr"><body>{children}</body></html>}

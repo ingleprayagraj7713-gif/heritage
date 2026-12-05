@@ -1,0 +1,1 @@
+export const nav={mr:{home:"मुख्यपृष्ठ",community:"समुदाय",events:"कार्यक्रम",passport:"फोर्ट पासपोर्ट",education:"शिक्षण",dashboard:"डॅशबोर्ड",login:"लॉगिन"},en:{home:"Home",community:"Community",events:"Events",passport:"Fort Passport",education:"Education",dashboard:"Dashboard",login:"Login"}};

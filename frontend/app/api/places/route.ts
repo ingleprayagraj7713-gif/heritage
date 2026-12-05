@@ -1,0 +1,1 @@
+import data from"../../../data/places.json";export async function GET(){return Response.json({items:data,count:data.length})}

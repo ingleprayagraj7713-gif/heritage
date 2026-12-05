@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "rajgad",
+    "type": "fort",
+    "name_mr": "राजगड",
+    "name_en": "Rajgad",
+    "district_mr": "पुणे",
+    "district_en": "Pune",
+    "category_mr": "डोंगरी किल्ला",
+    "category_en": "Hill Fort",
+    "summary_mr": "छत्रपती शिवाजी महाराजांच्या कारकिर्दीत दीर्घकाळ राजधानी राहिलेला सह्याद्रीतील ऐतिहासिक गड.",
+    "summary_en": "A historic Sahyadri fort that served for many years as a capital under Chhatrapati Shivaji Maharaj.",
+    "history_mr": "पूर्वी मुरुंबदेव म्हणून ओळखला जाणारा राजगड १६४७ मध्ये छत्रपती शिवाजी महाराजांच्या ताब्यात आला. सुमारे २६ वर्षे तो मराठा सत्तेची राजधानी होता. पद्मावती, सुवेळा आणि संजीवनी माची तसेच बालेकिल्ला ही प्रमुख आकर्षणे आहेत.",
+    "history_en": "Formerly known as Murumbdev, Rajgad came under Chhatrapati Shivaji Maharaj in 1647 and served as the Maratha capital for about 26 years. Padmavati, Suvela and Sanjivani machis and the citadel are major landmarks.",
+    "highlights_mr": [
+      "पद्मावती माची",
+      "संजीवनी माची",
+      "सुवेळा माची",
+      "बालेकिल्ला"
+    ],
+    "highlights_en": [
+      "Padmavati Machi",
+      "Sanjivani Machi",
+      "Suvela Machi",
+      "Citadel"
+    ],
+    "height": "1,376 m",
+    "difficulty": "Moderate–Difficult",
+    "source": "Department of Tourism Maharashtra",
+    "source_url": "https://maharashtratourism.gov.in/fort/rajgad/",
+    "image": "https://images.unsplash.com/photo-1597655601841-214a4cfe8b2c?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "slug": "shivneri",
+    "type": "fort",
+    "name_mr": "शिवनेरी",
+    "name_en": "Shivneri",
+    "district_mr": "पुणे",
+    "district_en": "Pune",
+    "category_mr": "डोंगरी किल्ला",
+    "category_en": "Hill Fort",
+    "summary_mr": "छत्रपती शिवाजी महाराजांचे जन्मस्थान म्हणून पूजनीय असलेला जुन्नरजवळील किल्ला.",
+    "summary_en": "The revered hill fort near Junnar known as the birthplace of Chhatrapati Shivaji Maharaj.",
+    "history_mr": "शिवनेरी हा प्राचीन सामरिक किल्ला असून येथे १९ फेब्रुवारी १६३० रोजी छत्रपती शिवाजी महाराजांचा जन्म झाला. सात दरवाजे, गंगा-जमुना टाकी, शिवाई देवी मंदिर आणि जन्मस्थळ ही महत्त्वाची स्थळे आहेत.",
+    "history_en": "Shivneri is an ancient strategic fort where Chhatrapati Shivaji Maharaj was born on 19 February 1630. Its seven gates, Ganga-Jamuna springs, Shivai Devi Temple and birthplace memorial are key features.",
+    "highlights_mr": [
+      "शिवजन्मस्थळ",
+      "सात दरवाजे",
+      "गंगा-जमुना टाकी",
+      "शिवाई देवी मंदिर"
+    ],
+    "highlights_en": [
+      "Birthplace memorial",
+      "Seven gates",
+      "Ganga-Jamuna springs",
+      "Shivai Devi Temple"
+    ],
+    "height": "~1,050 m",
+    "difficulty": "Easy–Moderate",
+    "source": "Department of Tourism Maharashtra",
+    "source_url": "https://maharashtratourism.gov.in/fort/shivneri/",
+    "image": "https://images.unsplash.com/photo-1625904835711-5b0bcbf21900?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "slug": "pratapgad",
+    "type": "fort",
+    "name_mr": "प्रतापगड",
+    "name_en": "Pratapgad",
+    "district_mr": "सातारा",
+    "district_en": "Satara",
+    "category_mr": "डोंगरी किल्ला",
+    "category_en": "Hill Fort",
+    "summary_mr": "१६५९ च्या प्रतापगडाच्या लढाईशी जोडलेला महाबळेश्वरजवळील सामरिक गड.",
+    "summary_en": "A strategic fort near Mahabaleshwar associated with the Battle of Pratapgad in 1659.",
+    "history_mr": "छत्रपती शिवाजी महाराजांच्या आदेशाने १६५६ मध्ये उभारण्यात आलेल्या या किल्ल्याने पार घाटाचे संरक्षण केले. १० नोव्हेंबर १६५९ रोजी येथे अफझलखानाविरुद्ध निर्णायक लढाई झाली.",
+    "history_en": "Built under the orders of Chhatrapati Shivaji Maharaj in 1656 to guard the Par Pass, it became the site of the decisive battle against Afzal Khan on 10 November 1659.",
+    "highlights_mr": [
+      "भवानी मंदिर",
+      "वरचा किल्ला",
+      "खालचा किल्ला",
+      "सह्याद्री दृश्य"
+    ],
+    "highlights_en": [
+      "Bhavani Temple",
+      "Upper fort",
+      "Lower fort",
+      "Sahyadri views"
+    ],
+    "height": "1,080 m",
+    "difficulty": "Easy–Moderate",
+    "source": "Department of Tourism Maharashtra",
+    "source_url": "https://maharashtratourism.gov.in/fort/pratapgad/",
+    "image": "https://images.unsplash.com/photo-1600100397608-f010f86747d1?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "slug": "trimbakeshwar",
+    "type": "temple",
+    "name_mr": "त्र्यंबकेश्वर",
+    "name_en": "Trimbakeshwar",
+    "district_mr": "नाशिक",
+    "district_en": "Nashik",
+    "category_mr": "ज्योतिर्लिंग",
+    "category_en": "Jyotirlinga",
+    "summary_mr": "ब्रह्मगिरी पर्वताच्या सान्निध्यातील बारा ज्योतिर्लिंगांपैकी एक पवित्र शिवमंदिर.",
+    "summary_en": "A sacred Shiva temple near Brahmagiri, revered as one of the twelve Jyotirlingas.",
+    "history_mr": "काळ्या दगडातील मंदिराची विद्यमान रचना अठराव्या शतकात पेशवा बाळाजी बाजीराव यांच्या काळात उभारली गेली. कुशावर्त कुंड आणि गोदावरीच्या उगमाशी हे क्षेत्र जोडलेले आहे.",
+    "history_en": "The present black-stone temple was commissioned in the eighteenth century during the period of Peshwa Balaji Baji Rao. The sacred landscape is associated with Kushavarta Kund and the origin of the Godavari.",
+    "highlights_mr": [
+      "ज्योतिर्लिंग",
+      "कुशावर्त कुंड",
+      "ब्रह्मगिरी",
+      "काळ्या दगडातील स्थापत्य"
+    ],
+    "highlights_en": [
+      "Jyotirlinga",
+      "Kushavarta Kund",
+      "Brahmagiri",
+      "Black-stone architecture"
+    ],
+    "height": "—",
+    "difficulty": "Family friendly",
+    "source": "Department of Tourism Maharashtra",
+    "source_url": "https://maharashtratourism.gov.in/temple/trimbakeshwar/",
+    "image": "https://images.unsplash.com/photo-1625038032515-308ab14d10b9?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "slug": "bhimashankar",
+    "type": "temple",
+    "name_mr": "भीमाशंकर",
+    "name_en": "Bhimashankar",
+    "district_mr": "पुणे",
+    "district_en": "Pune",
+    "category_mr": "ज्योतिर्लिंग",
+    "category_en": "Jyotirlinga",
+    "summary_mr": "सह्याद्रीच्या घनदाट जंगलातील ज्योतिर्लिंग, मंदिर आणि अभयारण्याचा अनोखा संगम.",
+    "summary_en": "A Jyotirlinga in the forested Sahyadris, combining pilgrimage, architecture and a wildlife sanctuary.",
+    "history_mr": "भीमाशंकर मंदिर नागर शैलीच्या प्रभावासाठी आणि स्वयंभू ज्योतिर्लिंगासाठी प्रसिद्ध आहे. मंदिर परिसर पश्चिम घाटातील जैवविविधतेने समृद्ध असलेल्या अभयारण्याने वेढलेला आहे.",
+    "history_en": "Bhimashankar Temple is known for its Nagara-style influence and Swayambhu Jyotirlinga. The shrine is surrounded by a biodiversity-rich wildlife sanctuary in the Western Ghats.",
+    "highlights_mr": [
+      "ज्योतिर्लिंग",
+      "नागर स्थापत्य",
+      "वन्यजीव अभयारण्य",
+      "सह्याद्री निसर्ग"
+    ],
+    "highlights_en": [
+      "Jyotirlinga",
+      "Nagara architecture",
+      "Wildlife sanctuary",
+      "Sahyadri landscape"
+    ],
+    "height": "~1,000 m region",
+    "difficulty": "Family friendly",
+    "source": "Department of Tourism Maharashtra",
+    "source_url": "https://maharashtratourism.gov.in/temple/bhimashankar/",
+    "image": "https://images.unsplash.com/photo-1609766418204-94aae0ecf987?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "slug": "ashtavinayak-morgaon",
+    "type": "temple",
+    "name_mr": "मयूरेश्वर, मोरगाव",
+    "name_en": "Mayureshwar, Morgaon",
+    "district_mr": "पुणे",
+    "district_en": "Pune",
+    "category_mr": "अष्टविनायक",
+    "category_en": "Ashtavinayak",
+    "summary_mr": "अष्टविनायक यात्रेतील परंपरेने प्रथम भेट दिले जाणारे गणपती मंदिर.",
+    "summary_en": "The Ganesh temple traditionally visited first in the Ashtavinayak pilgrimage circuit.",
+    "history_mr": "मोरगावचे मयूरेश्वर मंदिर अष्टविनायक परंपरेचे केंद्रीय तीर्थस्थान मानले जाते. यात्रेची सुरुवात आणि सांगता येथे करण्याची परंपरा आहे.",
+    "history_en": "Mayureshwar Temple at Morgaon is regarded as a central shrine in the Ashtavinayak tradition. Pilgrims traditionally begin and conclude the circuit here.",
+    "highlights_mr": [
+      "अष्टविनायक",
+      "गणेश मंदिर",
+      "यात्रा प्रारंभ",
+      "कऱ्हा नदी परिसर"
+    ],
+    "highlights_en": [
+      "Ashtavinayak",
+      "Ganesh shrine",
+      "Circuit starting point",
+      "Karha river region"
+    ],
+    "height": "—",
+    "difficulty": "Family friendly",
+    "source": "Temple trust / official district source required",
+    "source_url": "",
+    "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1400&q=80"
+  }
+]
