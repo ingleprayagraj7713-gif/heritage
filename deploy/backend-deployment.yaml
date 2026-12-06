@@ -13,9 +13,22 @@ spec:
       labels:
         app: heritage-backend
     spec:
+      initContainers:
+        - name: wait-for-database
+          image: postgres:16-alpine
+          command:
+            - sh
+            - -c
+            - until pg_isready -h heritage-db -p 5432 -U "$POSTGRES_USER" -d heritage; do sleep 2; done
+          env:
+            - name: POSTGRES_USER
+              valueFrom:
+                secretKeyRef:
+                  name: heritage-db-secret
+                  key: POSTGRES_USER
       containers:
         - name: backend
-          image: 260370509579.dkr.ecr.us-east-1.amazonaws.com/maharashtra-heritage-backend:test
+          image: 471208935971.dkr.ecr.us-east-1.amazonaws.com/backend:v1
           imagePullPolicy: Always
           ports:
             - name: http
@@ -26,8 +39,18 @@ spec:
                 secretKeyRef:
                   name: heritage-backend-secret
                   key: SECRET_KEY
+            - name: DB_USER
+              valueFrom:
+                secretKeyRef:
+                  name: heritage-db-secret
+                  key: POSTGRES_USER
+            - name: DB_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: heritage-db-secret
+                  key: POSTGRES_PASSWORD
             - name: DATABASE_URL
-              value: sqlite:////tmp/heritage.db
+              value: postgresql+psycopg://$(DB_USER):$(DB_PASSWORD)@heritage-db:5432/heritage
           readinessProbe:
             httpGet:
               path: /health

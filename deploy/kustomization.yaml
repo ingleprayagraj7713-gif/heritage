@@ -4,6 +4,7 @@ resources:
   - namespace.yaml
   - resource-quota.yaml
   - limit-range.yaml
+  - database.yaml
   - backend-deployment.yaml
   - backend-service.yaml
   - frontend-deployment.yaml

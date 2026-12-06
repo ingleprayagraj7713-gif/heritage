@@ -2,8 +2,9 @@
 
 This guide walks through running the Maharashtra Heritage Explorer locally and
 deploying it to Amazon EKS from macOS. The EKS example is a test setup: it
-publishes the frontend over plain HTTP, uses a temporary SQLite database, and
-does not configure TLS or durable storage.
+publishes the frontend over plain HTTP and uses a single-replica PostgreSQL
+database with a persistent volume. It does not configure TLS or managed
+database backups.
 
 ## 1. What will be created
 
@@ -16,7 +17,8 @@ does not configure TLS or durable storage.
   Service on port 80.
 - **Kubernetes resources:** namespace `heritage`, backend and frontend
   Deployments, an internal backend Service, a public frontend Service, and a
-  Secret for the backend signing key.
+  PostgreSQL StatefulSet with persistent storage, and Secrets for database
+  credentials and the backend signing key.
 
 AWS charges for the EKS control plane, EC2 nodes, load balancer, image storage,
 and network traffic while these resources exist. Delete them when finished;
@@ -249,8 +251,9 @@ applying.
 
 Run the following commands from the project root:
 
-Create the namespace and backend signing-key Secret. The Secret is created
-locally in Kubernetes; the generated value is not written into the repository:
+Create the namespace and both Secrets before applying the manifests. The
+generated credentials are stored in Kubernetes and are not written into the
+repository:
 
 ```bash
 kubectl create namespace heritage --dry-run=client -o yaml |
@@ -261,12 +264,20 @@ if ! kubectl get secret heritage-backend-secret -n heritage >/dev/null 2>&1; the
     --namespace heritage \
     --from-literal=SECRET_KEY="$(openssl rand -hex 32)"
 fi
+
+if ! kubectl get secret heritage-db-secret -n heritage >/dev/null 2>&1; then
+  kubectl create secret generic heritage-db-secret \
+    --namespace heritage \
+    --from-literal=POSTGRES_USER=heritage_app \
+    --from-literal=POSTGRES_PASSWORD="$(openssl rand -hex 32)"
+fi
 ```
 
 Apply the separate YAML files together using the Kustomize configuration:
 
 ```bash
 kubectl apply -k deploy/
+kubectl rollout status statefulset/heritage-db -n heritage
 kubectl rollout status deployment/heritage-backend -n heritage
 kubectl rollout status deployment/heritage-frontend -n heritage
 ```
@@ -330,6 +341,12 @@ kubectl rollout status deployment/heritage-frontend -n heritage
 - **Pods not ready:** inspect `kubectl describe pod -n heritage <pod-name>` and
   `kubectl logs -n heritage deployment/heritage-backend` or
   `kubectl logs -n heritage deployment/heritage-frontend`.
+- **Backend reports a missing Secret:** create `heritage-backend-secret` and
+  `heritage-db-secret` as shown in step 7, then restart the backend Deployment.
+- **Database pod not ready:** inspect
+  `kubectl describe pod -n heritage heritage-db-0` and
+  `kubectl logs -n heritage heritage-db-0`. Confirm the database Secret exists
+  and that the cluster has a default StorageClass for the 8Gi volume claim.
 - **No load-balancer address:** check
   `kubectl describe service heritage-frontend -n heritage`. Confirm the worker
   cluster has public subnets tagged for load balancers and AWS networking
@@ -344,6 +361,9 @@ kubectl rollout status deployment/heritage-frontend -n heritage
 
 Delete the namespace first so Kubernetes can remove the public load balancer,
 then delete the EKS cluster and node group:
+
+Deleting the namespace also deletes the PostgreSQL PersistentVolumeClaim and
+its data. Back up anything you need before running these commands.
 
 ```bash
 kubectl delete namespace heritage --wait=true
@@ -369,9 +389,9 @@ aws ecr delete-repository \
 - The frontend currently serves the bundled sample places itself; it does not
   call the backend. The backend is deployed separately and its health endpoint
   is available internally.
-- Backend SQLite data is stored under `/tmp` and is lost when the pod is
-  replaced. Use a managed database and migrations before relying on persistent
-  user data.
+- The in-cluster PostgreSQL instance has one replica and persistent storage but
+  no automated backups or high availability. Use a managed database before
+  relying on it for production data.
 - This setup is plain HTTP for testing only. Do not send sensitive data. Add a
-  domain, TLS, durable database, and production secrets management before
-  production use.
+  domain, TLS, managed database backups, and production secrets management
+  before production use.
